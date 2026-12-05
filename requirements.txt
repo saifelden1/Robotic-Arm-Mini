@@ -1,0 +1,2 @@
+# Runtime dependency; Tkinter is supplied by Python/the operating system.
+pyserial==3.5

@@ -1,0 +1,250 @@
+{
+  "servos": {
+    "base": {
+      "channel": 0,
+      "min": 0,
+      "max": 180,
+      "home": 27
+    },
+    "link1": {
+      "channel": 1,
+      "min": 0,
+      "max": 180,
+      "home": 65
+    },
+    "link2": {
+      "channel": 2,
+      "min": 0,
+      "max": 180,
+      "home": 144
+    },
+    "gripper": {
+      "channel": 3,
+      "min": 0,
+      "max": 180,
+      "home": 40,
+      "open": 40,
+      "close": 100
+    }
+  },
+  "x_axis": {
+    "zero_ticks": 0,
+    "zero_mm": 0.0,
+    "home_ticks": 0,
+    "max_ticks": 4714,
+    "max_mm": 1722.3740936304616,
+    "jog_pwm": 255,
+    "step_ticks": 1,
+    "pid": {
+      "kp": 1.2,
+      "ki": 0.05,
+      "kd": 0.15
+    },
+    "steps": {
+      "1": {
+        "ticks": 12535,
+        "mm": 0.0
+      },
+      "2": {
+        "ticks": 14035,
+        "mm": 150.0
+      },
+      "3": {
+        "ticks": 15535,
+        "mm": 300.0
+      }
+    }
+  },
+  "y_axis": {
+    "zero": {
+      "mm": 0.0,
+      "base": 90,
+      "link1": 120,
+      "link2": 65
+    },
+    "max": {
+      "mm": 150.0,
+      "base": 90,
+      "link1": 60,
+      "link2": 125
+    },
+    "steps": {
+      "1": {
+        "mm": 0.0,
+        "up": {
+          "base": 90,
+          "link1": 125,
+          "link2": 75
+        },
+        "down": {
+          "base": 90,
+          "link1": 120,
+          "link2": 65
+        }
+      },
+      "2": {
+        "mm": 75.0,
+        "up": {
+          "base": 90,
+          "link1": 95,
+          "link2": 100
+        },
+        "down": {
+          "base": 90,
+          "link1": 90,
+          "link2": 95
+        }
+      },
+      "3": {
+        "mm": 150.0,
+        "up": {
+          "base": 90,
+          "link1": 65,
+          "link2": 130
+        },
+        "down": {
+          "base": 90,
+          "link1": 60,
+          "link2": 125
+        }
+      }
+    }
+  },
+  "poses": {
+    "home": {
+      "x_ticks": 1290,
+      "base": 27,
+      "link1": 65,
+      "link2": 144,
+      "gripper": 40
+    },
+    "pickup": {
+      "x_ticks": 12535,
+      "base": 45,
+      "link1": 100,
+      "link2": 80,
+      "gripper": 40
+    }
+  },
+  "motion": {
+    "servo_ms_per_deg": 10,
+    "belt_min_pwm": 85,
+    "belt_max_pwm": 180,
+    "belt_tol_ticks": 100,
+    "belt_ramp_step": 18
+  },
+  "cell_overrides": {},
+  "pick_place": {
+    "travel": {
+      "x_ticks": 5346,
+      "base": 27,
+      "link1": 65,
+      "link2": 144,
+      "gripper": 32
+    },
+    "blocks": {
+      "1": {
+        "pick": {
+          "up": {
+            "x_ticks": 4950,
+            "base": 27,
+            "link1": 95,
+            "link2": 116,
+            "gripper": 32
+          },
+          "down": {
+            "x_ticks": 4950,
+            "base": 27,
+            "link1": 115,
+            "link2": 97,
+            "gripper": 180
+          }
+        },
+        "place": {
+          "up": {
+            "x_ticks": 650,
+            "base": 27,
+            "link1": 42,
+            "link2": 93,
+            "gripper": 40
+          },
+          "down": {
+            "x_ticks": 650,
+            "base": 27,
+            "link1": 48,
+            "link2": 85,
+            "gripper": 40
+          }
+        }
+      },
+      "2": {
+        "pick": {
+          "up": {
+            "x_ticks": 5000,
+            "base": 27,
+            "link1": 88,
+            "link2": 97,
+            "gripper": 32
+          },
+          "down": {
+            "x_ticks": 5000,
+            "base": 28,
+            "link1": 69,
+            "link2": 91,
+            "gripper": 47
+          }
+        },
+        "place": {
+          "up": {
+            "x_ticks": 650,
+            "base": 27,
+            "link1": 88,
+            "link2": 126,
+            "gripper": 180
+          },
+          "down": {
+            "x_ticks": 650,
+            "base": 27,
+            "link1": 77,
+            "link2": 95,
+            "gripper": 40
+          }
+        }
+      },
+      "3": {
+        "pick": {
+          "up": {
+            "x_ticks": 5000,
+            "base": 27,
+            "link1": 42,
+            "link2": 93,
+            "gripper": 40
+          },
+          "down": {
+            "x_ticks": 5000,
+            "base": 27,
+            "link1": 47,
+            "link2": 82,
+            "gripper": 180
+          }
+        },
+        "place": {
+          "up": {
+            "x_ticks": 650,
+            "base": 27,
+            "link1": 95,
+            "link2": 116,
+            "gripper": 180
+          },
+          "down": {
+            "x_ticks": 650,
+            "base": 27,
+            "link1": 114,
+            "link2": 95,
+            "gripper": 40
+          }
+        }
+      }
+    }
+  }
+}

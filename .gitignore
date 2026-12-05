@@ -1,0 +1,27 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Generated report/build files
+report/source/.build/
+.zig-cache/
+zig-out/
+*.exe.obj
+*.exe.pdb
+*.pdb
+# Editor and operating-system state
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# KiCad transient state
+*.lck
+*.kicad_prl
+fp-info-cache
+*-backups/
+*.bak
+# Logs and temporary calibration writes
+*.log
+.calibration.json.tmp
